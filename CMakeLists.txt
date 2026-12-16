@@ -26,3 +26,19 @@ add_executable(SysmonPerf ${SOURCES})
 # Link against Windows PDH library
 target_link_libraries(SysmonPerf pdh)
 
+# Created by Mrcoffeebean14.
+# Reproducible memory-growth workload for detector experiments
+add_executable(LeakSimulator src/LeakSimulator/main.cpp)
+
+# Created by Mrcoffeebean14.
+# ETW tracer executable
+set(ETW_SOURCES
+    src/EtwTracerMain.cpp
+    src/ETW/EtwController.cpp
+    src/ETW/EtwConsumer.cpp
+    src/SecurityHelper.cpp
+    src/AnomalyDetector.cpp
+)
+add_executable(EtwTracer ${ETW_SOURCES})
+target_link_libraries(EtwTracer advapi32 tdh)
+

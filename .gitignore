@@ -1,0 +1,10 @@
+build/
+frontend/dist/
+sysmon_log.csv
+frontend/public/sysmon_log.csv
+trace.etl
+etw_log.json
+sample_sysmon_log.csv
+.vs/
+*.user
+*.suo

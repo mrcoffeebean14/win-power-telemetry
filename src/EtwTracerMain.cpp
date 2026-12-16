@@ -5,6 +5,7 @@
 #include <chrono>
 #include <fstream>
 #include <iomanip>
+#include <ctime>
 
 #include "ETW/EtwController.h"
 #include "ETW/EtwConsumer.h"

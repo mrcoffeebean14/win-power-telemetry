@@ -4,6 +4,8 @@
 #include <thread>
 #include <chrono>
 #include <windows.h>
+#include <cstdlib>
+#include <cstring>
 
 int main() {
     std::cout << "Memory Leak Simulator started. PID: " << GetCurrentProcessId() << std::endl;

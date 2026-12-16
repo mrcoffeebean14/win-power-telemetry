@@ -5,6 +5,7 @@
 #include <thread>
 #include <ctime>
 #include <iomanip>
+#include <sstream>
 
 #include "TelemetryCollector.h"
 #include "AnomalyDetector.h"

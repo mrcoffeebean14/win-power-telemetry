@@ -24,7 +24,7 @@ set(SOURCES
 add_executable(SysmonPerf ${SOURCES})
 
 # Link against Windows PDH library
-target_link_libraries(SysmonPerf pdh)
+target_link_libraries(SysmonPerf pdh psapi)
 
 # Created by Mrcoffeebean14.
 # Reproducible memory-growth workload for detector experiments
